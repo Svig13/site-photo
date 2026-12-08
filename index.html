@@ -164,10 +164,10 @@ body:not(.home) .print .ph.real{border:0;box-shadow:0 10px 30px rgba(0,0,0,.45)}
 /* Écran d'ouverture : nom puis « Photographe » sur fond noir, puis fondu vers le site */
 .intro-screen{position:fixed;inset:0;z-index:100;background:#0b0b0a;color:#f2efe9;display:flex;align-items:center;justify-content:flex-start;padding:24px clamp(24px,9vw,140px);cursor:pointer;transition:opacity .9s ease,visibility .9s}
 .intro-screen.out{opacity:0;visibility:hidden}
-.intro-line{margin:0;font-family:var(--mono);text-transform:uppercase;letter-spacing:.06em;font-size:clamp(22px,3.9vw,58px);line-height:1.05;display:flex;flex-wrap:wrap;column-gap:.45em;row-gap:.1em;width:max-content;max-width:100%}
+.intro-line{margin:0;font-family:var(--mono);text-transform:uppercase;letter-spacing:.06em;font-size:clamp(22px,3.9vw,58px);line-height:1.05;display:flex;flex-wrap:wrap;column-gap:.7em;row-gap:.25em;align-items:baseline;width:max-content;max-width:100%}
 .intro-name,.intro-role{white-space:nowrap}
 .intro-name{font-weight:700;opacity:0;transform:translateY(8px);animation:introIn 1.1s .25s ease forwards}
-.intro-role{font-weight:300;color:#8f8b83;opacity:0;transform:translateY(8px);animation:introIn 1s 1.3s ease forwards}
+.intro-role{font-weight:400;font-size:max(11px,.36em);letter-spacing:.32em;color:#8f8b83;opacity:0;transform:translateY(8px);animation:introIn 1s 1.3s ease forwards}
 @keyframes introIn{to{opacity:1;transform:none}}
 @media (prefers-reduced-motion:reduce){.intro-name,.intro-role{animation-duration:.01s;animation-delay:0s}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
