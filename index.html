@@ -34,7 +34,7 @@ a{color:inherit}
 .draft{font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#fff;background:var(--accent);text-align:center;padding:6px 16px}
 
 header.site{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--bg)}
-header.site .wrap{display:flex;align-items:center;justify-content:flex-end;gap:16px;padding-block:18px;flex-wrap:wrap}
+header.site .wrap{display:flex;align-items:center;justify-content:flex-start;gap:16px;padding-block:18px;flex-wrap:wrap}
 .brand{font-family:var(--mono);font-weight:700;font-size:20px;letter-spacing:.04em;text-transform:uppercase;text-decoration:none;line-height:1}
 .brand small{display:block;font-family:var(--mono);font-size:10px;font-weight:400;letter-spacing:.2em;color:var(--muted);margin-top:6px}
 nav.main{display:flex;gap:clamp(14px,2.4vw,32px);flex-wrap:wrap}
@@ -177,7 +177,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
 <header class="site">
   <div class="wrap">
     <nav class="main" aria-label="Navigation principale">
-      <a href="#accueil" data-nav="series">Séries</a>
+      <span id="nav-series" style="display:contents"></span>
       <a href="#apropos" data-nav="apropos">À propos</a>
       <a href="#tirages" data-nav="tirages">Tirages</a>
       <a href="#contact" data-nav="contact">Contact</a>
@@ -247,7 +247,6 @@ function series(s){
     </figure>`;
   }).join("");
   return `<section class="view">
-    <a class="back" href="#accueil">← Toutes les séries</a>
     <div class="series-head${s.text ? '' : ' solo'}">
       <div><h1>${esc(s.title)}</h1><p class="facts"><span>${esc(s.place)}</span><span>${esc(s.years)}</span><span>${count(s)} images</span></p></div>
       ${s.text ? `<p class="text">${esc(s.text)}</p>` : ''}
@@ -256,7 +255,7 @@ function series(s){
     ${SERIES.length > 1 ? `<nav class="series-nav" aria-label="Autres séries">
       <a href="#serie-${prev.id}"><span>← Série précédente</span>${esc(prev.title)}</a>
       <a href="#serie-${next.id}" style="text-align:right"><span>Série suivante →</span>${esc(next.title)}</a>
-    </nav>` : `<nav class="series-nav" aria-label="Retour"><a href="#accueil"><span>←</span>Toutes les séries</a></nav>`}
+    </nav>` : ''}
   </section>`;
 }
 
@@ -358,17 +357,18 @@ const header = document.querySelector("header.site");
 function setHdr(){ document.documentElement.style.setProperty("--hdr", header.getBoundingClientRect().bottom + "px"); }
 window.addEventListener("resize", setHdr);
 
+document.getElementById("nav-series").innerHTML = SERIES.map(s=>`<a href="#serie-${s.id}" data-nav="serie-${s.id}">${esc(s.title)}</a>`).join("");
 function route(){
   const h = (location.hash || "#accueil").slice(1);
   let html, nav = h, isHome = false;
   if(h.startsWith("serie-")){
     current = SERIES.find(s=>"serie-"+s.id===h) || SERIES[0];
-    html = series(current); nav = "series";
+    html = series(current); nav = h;
   } else {
     current = null;
     const pages = {tirages, apropos, contact};
     if(pages[h]) html = pages[h]();
-    else { html = home(); nav = "series"; }
+    else { current = SERIES[0]; html = series(current); nav = "serie-"+current.id; }
   }
   document.body.classList.toggle("home", isHome);
   app.innerHTML = html;
