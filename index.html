@@ -34,7 +34,7 @@ a{color:inherit}
 .draft{font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#fff;background:var(--accent);text-align:center;padding:6px 16px}
 
 header.site{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--bg)}
-header.site .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:18px;flex-wrap:wrap}
+header.site .wrap{display:flex;align-items:center;justify-content:flex-end;gap:16px;padding-block:18px;flex-wrap:wrap}
 .brand{font-family:var(--mono);font-weight:700;font-size:20px;letter-spacing:.04em;text-transform:uppercase;text-decoration:none;line-height:1}
 .brand small{display:block;font-family:var(--mono);font-size:10px;font-weight:400;letter-spacing:.2em;color:var(--muted);margin-top:6px}
 nav.main{display:flex;gap:clamp(14px,2.4vw,32px);flex-wrap:wrap}
@@ -176,8 +176,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
 
 <header class="site">
   <div class="wrap">
-    <a class="brand" href="#accueil">Simon Viguié<small>Photographies</small></a>
     <nav class="main" aria-label="Navigation principale">
+      <a href="#accueil" data-nav="series">Séries</a>
       <a href="#apropos" data-nav="apropos">À propos</a>
       <a href="#tirages" data-nav="tirages">Tirages</a>
       <a href="#contact" data-nav="contact">Contact</a>
