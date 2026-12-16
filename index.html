@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Simon Viguié Photographies</title>
-<meta name="claude:search" content="Portfolio de photographie de rue avec écran d'ouverture noir, diaporama d'accueil, séries en pleine page, tirages à vendre, à propos et contact. Fond noir pour les pages, bandeau blanc, typographie Arimo et Newsreader.">
+<meta name="claude:search" content="Portfolio de photographie de rue avec écran d'ouverture noir, puis les séries en pleine page dès l'accueil, tirages à vendre, à propos et contact. Fond noir pour les pages, bandeau blanc, typographie Arimo et Newsreader.">
 <meta name="description" content="Simon Viguié, photographies de rue : Marseille, Saintes-Maries-de-la-Mer, Wimereux, Maroc, Londres.">
 <meta property="og:title" content="Simon Viguié Photographies">
 <meta property="og:image" content="photos/marseille/06.jpg">
@@ -185,7 +185,6 @@ body:not(.home) .print .ph.real{border:0;box-shadow:0 10px 30px rgba(0,0,0,.45)}
     <a class="brand" href="#accueil">Simon Viguié<small>Photographies</small></a>
     <nav class="main" aria-label="Navigation principale">
       <a href="#apropos" data-nav="apropos">À propos</a>
-      <a href="#series" data-nav="series">Séries</a>
       <a href="#tirages" data-nav="tirages">Tirages</a>
       <a href="#contact" data-nav="contact">Contact</a>
     </nav>
@@ -206,19 +205,9 @@ body:not(.home) .print .ph.real{border:0;box-shadow:0 10px 30px rgba(0,0,0,.45)}
 /* ——— Contenu du site : c'est ici qu'on remplacera les exemples par tes vraies séries ——— */
 const SERIES = [
   { id:"marseille", title:"Marseille", place:"Marseille", years:"2025–2026", blurb:"", text:"",
-    photos:[{"src": "photos/marseille/01.jpg", "w": 2560, "h": 1707, "exif": ""}, {"src": "photos/marseille/02.jpg", "w": 2560, "h": 1653, "exif": ""}, {"src": "photos/marseille/03.jpg", "w": 2560, "h": 1707, "exif": ""}, {"src": "photos/marseille/04.jpg", "w": 2560, "h": 1707, "exif": ""}, {"src": "photos/marseille/05.jpg", "w": 2048, "h": 2560, "exif": ""}, {"src": "photos/marseille/06.jpg", "w": 2560, "h": 1707, "exif": ""}, {"src": "photos/marseille/07.jpg", "w": 2560, "h": 1708, "exif": ""}, {"src": "photos/marseille/08.jpg", "w": 2560, "h": 1706, "exif": ""}, {"src": "photos/marseille/09.jpg", "w": 2560, "h": 1708, "exif": ""}, {"src": "photos/marseille/10.jpg", "w": 2560, "h": 1708, "exif": ""}] },
-  { id:"saintes-maries", title:"Pèlerinage aux Saintes-Maries-de-la-Mer", place:"Saintes-Maries-de-la-Mer", years:"Mai 2026", blurb:"", text:"",
-    photos:[{"src": "photos/saintes-maries/08.jpg", "w": 2560, "h": 1708, "exif": ""}, {"src": "photos/saintes-maries/04.jpg", "w": 2560, "h": 1707, "exif": ""}, {"src": "photos/saintes-maries/07.jpg", "w": 2560, "h": 1707, "exif": ""}, {"src": "photos/saintes-maries/05.jpg", "w": 2560, "h": 1707, "exif": ""}, {"src": "photos/saintes-maries/03.jpg", "w": 2560, "h": 1707, "exif": ""}, {"src": "photos/saintes-maries/11.jpg", "w": 2560, "h": 1708, "exif": ""}, {"src": "photos/saintes-maries/09.jpg", "w": 2560, "h": 1707, "exif": ""}, {"src": "photos/saintes-maries/01.jpg", "w": 2560, "h": 1707, "exif": ""}] },
-  { id:"paysages-du-nord", title:"Paysages du nord", place:"Wimereux", years:"Septembre 2026", blurb:"Wimereux, septembre 2026.", text:"",
-    photos:[{"src": "photos/paysages-du-nord/01.jpg", "w": 2560, "h": 1708, "exif": ""}, {"src": "photos/paysages-du-nord/04.jpg", "w": 2560, "h": 1708, "exif": ""}, {"src": "photos/paysages-du-nord/08.jpg", "w": 2560, "h": 1707, "exif": "Leica Q2 · 28 mm · f/8 · 1/1000 s · ISO 400"}, {"src": "photos/paysages-du-nord/05.jpg", "w": 2560, "h": 1708, "exif": "Leica Q2 · 28 mm · f/8 · 1/500 s · ISO 400"}, {"src": "photos/paysages-du-nord/02.jpg", "w": 2560, "h": 1707, "exif": "Leica Q2 · 28 mm · f/8 · 1/1000 s · ISO 400"}, {"src": "photos/paysages-du-nord/06.jpg", "w": 2560, "h": 1708, "exif": ""}] },
-  { id:"maroc", title:"Maroc", place:"Tanger et Chefchaouen", years:"Novembre 2025", blurb:"", text:"",
-    photos:[{"src": "photos/chefchaouen/05.jpg", "w": 2560, "h": 1707, "exif": ""}, {"src": "photos/chefchaouen/01.jpg", "w": 2560, "h": 1707, "exif": ""}, {"src": "photos/chefchaouen/04.jpg", "w": 2560, "h": 1707, "exif": ""}, {"src": "photos/chefchaouen/02.jpg", "w": 2560, "h": 1708, "exif": ""}, {"src": "photos/chefchaouen/03.jpg", "w": 2560, "h": 1707, "exif": ""}, {"src": "photos/maroc/01.jpg", "w": 2560, "h": 1706, "exif": ""}, {"src": "photos/maroc/03.jpg", "w": 2560, "h": 1706, "exif": ""}, {"src": "photos/maroc/02.jpg", "w": 2560, "h": 1706, "exif": ""}] },
-  { id:"londres", title:"Londres", place:"Londres", years:"Mai 2026", blurb:"", text:"",
-    photos:[{"src": "photos/londres/01.jpg", "w": 1707, "h": 2560, "exif": ""}, {"src": "photos/londres/02.jpg", "w": 2560, "h": 1708, "exif": ""}, {"src": "photos/londres/03.jpg", "w": 2560, "h": 1707, "exif": ""}, {"src": "photos/londres/04.jpg", "w": 2560, "h": 1708, "exif": ""}, {"src": "photos/londres/05.jpg", "w": 2560, "h": 1707, "exif": ""}] }
+    photos:[{"src": "photos/marseille/01.jpg", "w": 2560, "h": 1707, "exif": ""}, {"src": "photos/marseille/02.jpg", "w": 2560, "h": 1653, "exif": ""}, {"src": "photos/marseille/03.jpg", "w": 2560, "h": 1707, "exif": ""}, {"src": "photos/marseille/04.jpg", "w": 2560, "h": 1707, "exif": ""}, {"src": "photos/marseille/05.jpg", "w": 2048, "h": 2560, "exif": ""}, {"src": "photos/marseille/06.jpg", "w": 2560, "h": 1707, "exif": ""}, {"src": "photos/marseille/07.jpg", "w": 2560, "h": 1708, "exif": ""}, {"src": "photos/marseille/08.jpg", "w": 2560, "h": 1706, "exif": ""}, {"src": "photos/marseille/09.jpg", "w": 2560, "h": 1708, "exif": ""}, {"src": "photos/marseille/10.jpg", "w": 2560, "h": 1708, "exif": ""}] }
 ];
 /* Pour chaque photo : format (paysage, portrait, carré) et légende EXIF — à remplir avec les vraies données. */
-/* Sélection de la page d'accueil : [série, numéro de photo dans la série (0 = première)] */
-const HOME_SELECTION = [["marseille", 5], ["paysages-du-nord", 2], ["saintes-maries", 0], ["marseille", 1], ["paysages-du-nord", 1]];
 const SHAPES = ["landscape","portrait","landscape","square","portrait","landscape","landscape","portrait"];
 const EXIF = ["28 mm · f/5.6 · 1/250 s · ISO 200","28 mm · f/2.8 · 1/60 s · ISO 3200","35 mm · f/8 · 1/500 s · ISO 100","28 mm · f/4 · 1/125 s · ISO 800"];
 
@@ -264,29 +253,76 @@ function series(s){
     </figure>`;
   }).join("");
   return `<section class="view">
-    <a class="back" href="#series">← Toutes les séries</a>
+    <a class="back" href="#accueil">← Toutes les séries</a>
     <div class="series-head${s.text ? '' : ' solo'}">
       <div><h1>${esc(s.title)}</h1><p class="facts"><span>${esc(s.place)}</span><span>${esc(s.years)}</span><span>${count(s)} images</span></p></div>
       ${s.text ? `<p class="text">${esc(s.text)}</p>` : ''}
     </div>
     <div class="plates">${plates}</div>
-    <nav class="series-nav" aria-label="Autres séries">
+    ${SERIES.length > 1 ? `<nav class="series-nav" aria-label="Autres séries">
       <a href="#serie-${prev.id}"><span>← Série précédente</span>${esc(prev.title)}</a>
       <a href="#serie-${next.id}" style="text-align:right"><span>Série suivante →</span>${esc(next.title)}</a>
-    </nav>
+    </nav>` : `<nav class="series-nav" aria-label="Retour"><a href="#accueil"><span>←</span>Toutes les séries</a></nav>`}
   </section>`;
 }
 
 /* Photos à vendre dans l'onglet Tirages : [série, numéro de photo dans la série (0 = première)] */
-const FOR_SALE = [["marseille", 1, "36 × 26 cm, marges blanches comprises · Tirage Epson P20000 sur papier Baryta Hahnemühle 315 g", "60 €"], ["marseille", 5, "36 × 26 cm, marges blanches comprises · Tirage Epson P20000 sur papier Baryta Hahnemühle 315 g", "60 €"], ["paysages-du-nord", 1, "36 × 26 cm, marges blanches comprises · Tirage Epson P20000 sur papier Baryta Hahnemühle 315 g", "60 €"], ["marseille", 4, "20 × 30 cm, marges blanches comprises · Tirage Epson P20000 sur papier Baryta Hahnemühle 315 g", "45 €"], ["marseille", 8, "36 × 26 cm, marges blanches comprises · Tirage Epson P20000 sur papier Baryta Hahnemühle 315 g", "60 €"]];
+/* Photos à vendre : chaque tirage indique son image, son lieu, sa date, son format et son prix */
+const FOR_SALE = [
+ {
+  "src": "photos/marseille/02.jpg",
+  "w": 2560,
+  "h": 1653,
+  "place": "Marseille",
+  "years": "2025–2026",
+  "spec": "36 × 26 cm, marges blanches comprises · Tirage Epson P20000 sur papier Baryta Hahnemühle 315 g",
+  "price": "60 €"
+ },
+ {
+  "src": "photos/marseille/06.jpg",
+  "w": 2560,
+  "h": 1707,
+  "place": "Marseille",
+  "years": "2025–2026",
+  "spec": "36 × 26 cm, marges blanches comprises · Tirage Epson P20000 sur papier Baryta Hahnemühle 315 g",
+  "price": "60 €"
+ },
+ {
+  "src": "photos/paysages-du-nord/04.jpg",
+  "w": 2560,
+  "h": 1708,
+  "place": "Wimereux",
+  "years": "Septembre 2026",
+  "spec": "36 × 26 cm, marges blanches comprises · Tirage Epson P20000 sur papier Baryta Hahnemühle 315 g",
+  "price": "60 €"
+ },
+ {
+  "src": "photos/marseille/05.jpg",
+  "w": 2048,
+  "h": 2560,
+  "place": "Marseille",
+  "years": "2025–2026",
+  "spec": "20 × 30 cm, marges blanches comprises · Tirage Epson P20000 sur papier Baryta Hahnemühle 315 g",
+  "price": "45 €"
+ },
+ {
+  "src": "photos/marseille/09.jpg",
+  "w": 2560,
+  "h": 1708,
+  "place": "Marseille",
+  "years": "2025–2026",
+  "spec": "36 × 26 cm, marges blanches comprises · Tirage Epson P20000 sur papier Baryta Hahnemühle 315 g",
+  "price": "60 €"
+ }
+];
 function tirages(){
-  const items = FOR_SALE.map(([id,n,spec,price],k)=>{ const s = SERIES.find(x=>x.id===id); return {s, n, spec, price, ref:String(k+1).padStart(2,"0")}; });
+  const items = FOR_SALE.map((it,k)=>({...it, ref:String(k+1).padStart(2,"0")}));
   return `<section class="view">
     <h1 class="page-title">Tirages</h1>
     <div class="prints">${items.map(it=>`
-      <figure class="print${it.s.photos[it.n].h > it.s.photos[it.n].w ? ' portrait' : ''}" style="--ar:${(it.s.photos[it.n].w/it.s.photos[it.n].h).toFixed(4)}">
-        ${photo(it.s, it.n, "landscape")}
-        <figcaption><span class="ref">Réf. ${it.ref} · ${esc(it.s.place)}, ${esc(it.s.years.toLowerCase())}</span>${it.spec ? `<span class="pspec">${esc(it.spec)}</span>${it.price ? `<span class="price">${esc(it.price)}</span>` : ''}` : ''}</figcaption>
+      <figure class="print${it.h > it.w ? ' portrait' : ''}" style="--ar:${(it.w/it.h).toFixed(4)}">
+        <div class="ph real" style="aspect-ratio:${it.w}/${it.h}"><img src="${it.src}" width="${it.w}" height="${it.h}" alt="Tirage, ${esc(it.place)}" loading="lazy" decoding="async"></div>
+        <figcaption><span class="ref">Réf. ${it.ref} · ${esc(it.place)}, ${esc(it.years.toLowerCase())}</span>${it.spec ? `<span class="pspec">${esc(it.spec)}</span>${it.price ? `<span class="price">${esc(it.price)}</span>` : ''}` : ''}</figcaption>
       </figure>`).join("")}</div>
     <div class="note"><p class="label">Commander</p>Pour commander un tirage, indiquez par mail la référence de l'image. Délai de fabrication et livraison précisés à la commande. <a href="#contact">Écrire →</a></div>
   </section>`;
@@ -323,53 +359,27 @@ function contact(){
   </section>`;
 }
 
-let current = null, slideTimer = null;
+let current = null;
 const header = document.querySelector("header.site");
 function setHdr(){ document.documentElement.style.setProperty("--hdr", header.getBoundingClientRect().bottom + "px"); }
 window.addEventListener("resize", setHdr);
 
-function accueil(){
-  const slides = HOME_SELECTION.map(([id,i])=>{ const s = SERIES.find(x=>x.id===id); return { s, p: s.photos[i] }; });
-  return `<section class="slideshow" aria-roledescription="diaporama" aria-label="Sélection de photographies">
-    ${slides.map((d,k)=>`<figure class="slide${k===0?' on':''}" aria-hidden="${k!==0}"><img src="${d.p.src}" alt="${esc(d.s.title)}" ${k<2?'':'loading="lazy"'} decoding="async"></figure>`).join("")}
-    <button class="ss-zone prev" type="button" aria-label="Photo précédente"></button>
-    <button class="ss-zone next" type="button" aria-label="Photo suivante"></button>
-  </section>`;
-}
-function startSlides(){
-  const els = [...app.querySelectorAll(".slide")];
-  let k = 0;
-  const go = n => {
-    els[k].classList.remove("on"); els[k].setAttribute("aria-hidden","true");
-    k = (n + els.length) % els.length;
-    els[k].classList.add("on"); els[k].setAttribute("aria-hidden","false");
-  };
-  const restart = () => { clearInterval(slideTimer); slideTimer = setInterval(()=>go(k+1), 5000); };
-  app.querySelector(".ss-zone.prev").onclick = ()=>{ go(k-1); restart(); };
-  app.querySelector(".ss-zone.next").onclick = ()=>{ go(k+1); restart(); };
-  app._slideKey = e => { if(e.key==="ArrowRight"){ go(k+1); restart(); } else if(e.key==="ArrowLeft"){ go(k-1); restart(); } };
-  go(0); restart();
-}
-document.addEventListener("keydown", e=>{ if(document.body.classList.contains("home") && lb.hidden && app._slideKey) app._slideKey(e); });
-
 function route(){
   const h = (location.hash || "#accueil").slice(1);
-  clearInterval(slideTimer); app._slideKey = null;
   let html, nav = h, isHome = false;
   if(h.startsWith("serie-")){
     current = SERIES.find(s=>"serie-"+s.id===h) || SERIES[0];
     html = series(current); nav = "series";
   } else {
     current = null;
-    const pages = {series:home, tirages, apropos, contact};
+    const pages = {tirages, apropos, contact};
     if(pages[h]) html = pages[h]();
-    else { html = accueil(); nav = "accueil"; isHome = true; }
+    else { html = home(); nav = "series"; }
   }
   document.body.classList.toggle("home", isHome);
   app.innerHTML = html;
   document.querySelectorAll("[data-nav]").forEach(a=>{ if(a.dataset.nav===nav) a.setAttribute("aria-current","page"); else a.removeAttribute("aria-current"); });
   window.scrollTo(0,0);
-  if(isHome){ setHdr(); startSlides(); }
 }
 window.addEventListener("hashchange", route);
 
