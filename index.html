@@ -44,6 +44,15 @@ nav.main a[aria-current="page"]{color:var(--fg);border-color:var(--accent)}
 
 main{min-height:60vh}
 
+/* Écran large : onglets en colonne à gauche */
+@media (min-width:900px){
+  header.site{position:fixed;top:0;left:0;bottom:0;width:clamp(170px,15vw,230px)}
+  header.site .wrap{max-width:none;margin:0;padding:clamp(40px,6vh,72px) 0 0 clamp(24px,3vw,44px);display:block}
+  nav.main{flex-direction:column;align-items:flex-start;gap:14px}
+  body > main.wrap, body > footer, body > .draft{margin-left:clamp(170px,15vw,230px);margin-right:0}
+  body > main.wrap{max-width:1280px;padding-left:0}
+}
+
 /* Accueil : diaporama plein écran sous le bandeau */
 body.home .draft, body.home footer{display:none}
 body.home{overflow:hidden}
@@ -247,10 +256,7 @@ function series(s){
     </figure>`;
   }).join("");
   return `<section class="view">
-    <div class="series-head${s.text ? '' : ' solo'}">
-      <div><h1>${esc(s.title)}</h1><p class="facts"><span>${esc(s.place)}</span><span>${esc(s.years)}</span><span>${count(s)} images</span></p></div>
-      ${s.text ? `<p class="text">${esc(s.text)}</p>` : ''}
-    </div>
+    <h1 class="sr-only" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">${esc(s.title)}</h1>
     <div class="plates">${plates}</div>
     ${SERIES.length > 1 ? `<nav class="series-nav" aria-label="Autres séries">
       <a href="#serie-${prev.id}"><span>← Série précédente</span>${esc(prev.title)}</a>
