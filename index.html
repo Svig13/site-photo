@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Simon Viguié Photographies</title>
-<meta name="claude:search" content="Portfolio de photographie de rue avec écran d'ouverture noir, puis les séries en pleine page dès l'accueil, tirages à vendre, à propos et contact. Fond noir pour les pages, bandeau blanc, typographie Arimo et Newsreader.">
+<meta name="claude:search" content="Portfolio de photographie de rue avec écran d'ouverture noir, puis les séries en pleine page dès l'accueil, tirages à vendre, à propos et contact. Fond blanc, typographie Arimo et Newsreader.">
 <meta name="description" content="Simon Viguié, photographies de rue : Marseille, Saintes-Maries-de-la-Mer, Wimereux, Maroc, Londres.">
 <meta property="og:title" content="Simon Viguié Photographies">
 <meta property="og:image" content="photos/marseille/06.jpg">
@@ -154,13 +154,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
 :root{--mat:#ffffff}
 .print .ph.real{padding:var(--pad);background:var(--mat);aspect-ratio:auto!important;border:1px solid var(--line);box-shadow:0 12px 28px rgba(20,20,18,.14)}
 .print .ph.real img{height:auto}
-/* Accueil sur fond blanc ; dès qu'on entre dans un onglet, le contenu passe sur fond noir et le bandeau reste blanc */
-body:not(.home){background:#0f0f0e}
-body:not(.home) main, body:not(.home) footer, body:not(.home) .lb{
-  --bg:#0f0f0e; --surface:#181816; --line:#2a2a27; --fg:#e9e6df; --muted:#8d8a82; --accent:#d6a24e;
-  --mat:#f4f2ee; background:var(--bg); color:var(--fg); color-scheme:dark;
-}
-body:not(.home) .print .ph.real{border:0;box-shadow:0 10px 30px rgba(0,0,0,.45)}
+/* Tout le site sur fond blanc (seul l'écran d'ouverture reste sombre) */
 /* Écran d'ouverture : nom puis « Photographe » sur fond noir, puis fondu vers le site */
 .intro-screen{position:fixed;inset:0;z-index:100;background:#1c1c1b;color:#f2efe9;display:flex;align-items:center;justify-content:flex-start;padding:24px clamp(24px,9vw,140px);cursor:pointer;transition:opacity .9s ease,visibility .9s}
 .intro-screen.out{opacity:0;visibility:hidden}
